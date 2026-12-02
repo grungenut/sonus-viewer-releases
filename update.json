@@ -1,12 +1,20 @@
 {
-  "version": "2026.12.3",
-  "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.3/Sonus_Viewer_2026.12.3_alpha_Setup.exe",
-  "checksum": "sha256:cd2500740a28173df4b3ba603d1e1ff4e87d24d8e9d87f9e6a59b0071d44aefc",
-  "release_notes": "- Mark a study read or unread in UC PACS with the checkmark at the top right\n- Click \"Sonus Viewer\" at the top left for Open folder, Study marking, Preferences and About\n- Folders can be opened for a week after a study is opened from UC PACS",
-  "size": 835991454,
+  "version": "2026.12.2b",
+  "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.2b/Sonus_Viewer_2026.12.2b_alpha_Setup.exe",
+  "checksum": "sha256:dbe8d83fb95c86e57a33f8cc6ab089c0db788d034125fbdf9f4025d0c1e1962a",
+  "release_notes": "- Opens only from a licensed UC PACS; UC PACS must be on version 2026.12.2b or newer\n- About shows who the viewer is licensed to\n- Version names now follow the date, with a letter for a further release that day",
+  "size": 835994064,
   "required": false,
   "stable": true,
   "history": [
+    {
+      "version": "2026.12.3",
+      "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.3/Sonus_Viewer_2026.12.3_alpha_Setup.exe",
+      "checksum": "sha256:cd2500740a28173df4b3ba603d1e1ff4e87d24d8e9d87f9e6a59b0071d44aefc",
+      "release_notes": "- Mark a study read or unread in UC PACS with the checkmark at the top right\n- Click \"Sonus Viewer\" at the top left for Open folder, Study marking, Preferences and About\n- Folders can be opened for a week after a study is opened from UC PACS",
+      "size": 835991454,
+      "stable": true
+    },
     {
       "version": "2026.12.2",
       "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.2/Sonus_Viewer_2026.12.2_alpha_Setup.exe",
