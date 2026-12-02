@@ -1,0 +1,10 @@
+{
+  "version": "2026.12.2",
+  "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.2/Sonus_Viewer_2026.12.2_alpha_Setup.exe",
+  "checksum": "sha256:0eeb3a68fe9482ace195761aed8c0393936d3eaf2e3f392547369a043d0eadc7",
+  "release_notes": "- Version number and an About page in Preferences\n- Updates itself: once a week it asks when a new version is ready\n- Opens only from UC PACS\n- A second study opened from UC PACS now opens in the same window\n- Your button layout and newer settings now follow you between computers",
+  "size": 835990373,
+  "required": false,
+  "stable": true,
+  "history": []
+}
