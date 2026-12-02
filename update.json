@@ -11,9 +11,9 @@
       "version": "2026.12.3",
       "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.3/Sonus_Viewer_2026.12.3_alpha_Setup.exe",
       "checksum": "sha256:cd2500740a28173df4b3ba603d1e1ff4e87d24d8e9d87f9e6a59b0071d44aefc",
-      "release_notes": "- Mark a study read or unread in UC PACS with the checkmark at the top right\n- Click \"Sonus Viewer\" at the top left for Open folder, Study marking, Preferences and About\n- Folders can be opened for a week after a study is opened from UC PACS",
+      "release_notes": "- Mark a study read or unread in UC PACS with the checkmark at the top right\n- Click \"Sonus Viewer\" at the top left for Open folder, Study marking, Preferences and About\n- Folders can be opened for a week after a study is opened from UC PACS\n(Withdrawn: this was the second release of 2026-12-02, misnamed; replaced by 2026.12.2b.)",
       "size": 835991454,
-      "stable": true
+      "stable": false
     },
     {
       "version": "2026.12.2",
