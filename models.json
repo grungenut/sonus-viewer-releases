@@ -1,0 +1,108 @@
+{
+ "version": "2026.12.6",
+ "published": "2026-12-06",
+ "files": [
+  {
+   "name": "axial.json",
+   "size": 309,
+   "sha256": "62cdc9984ba4a09ebeb814d526dc172d0012730aa62979aa1f4952978b91f73c",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/axial.json"
+  },
+  {
+   "name": "axial.onnx",
+   "size": 87213499,
+   "sha256": "1a91fbe0ca03915d01c34954ed21b3eea4fc19400f1bba33771688a108db30d6",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/axial.onnx"
+  },
+  {
+   "name": "bodies.json",
+   "size": 602,
+   "sha256": "9d25d0ced62ee18b9696f64c281db6f7efa0f145fa9083f1d7d6d57a55e2b912",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/bodies.json"
+  },
+  {
+   "name": "bodies.onnx",
+   "size": 87217459,
+   "sha256": "328d65e685c54f60a60cab8114b1253d132bbec88f59ae321896ae647aca1de8",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/bodies.onnx"
+  },
+  {
+   "name": "condylar.json",
+   "size": 310,
+   "sha256": "2b7c8712f5c24075bbb19ce7001dc6c3b29e2ad9a6677fb786c58f14ebd7de1c",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/condylar.json"
+  },
+  {
+   "name": "condylar.onnx",
+   "size": 87213499,
+   "sha256": "53b787fdec5d231b09544e9b530c7adbbaef1f3191c4682b9ac3297c714930ac",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/condylar.onnx"
+  },
+  {
+   "name": "degen.json",
+   "size": 287,
+   "sha256": "24fdaae656f8bdaf4d2ff8287e7d343eb3218e49f424ae4a1c1a63b4d9bc79c3",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/degen.json"
+  },
+  {
+   "name": "degen.onnx",
+   "size": 229516,
+   "sha256": "3f4d9b94721f00947aec5876c6b5e00fb1a2f07b839f8dcb6d309371571030c7",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/degen.onnx"
+  },
+  {
+   "name": "degen.onnx.data",
+   "size": 85383808,
+   "sha256": "880d293f8aeedc3fa66cc62714021fdd530865ead51bcb7b010d0d41656da7df",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/degen.onnx.data"
+  },
+  {
+   "name": "frontal.json",
+   "size": 317,
+   "sha256": "3cff55f3cc18768707e2a6bd99319c5b2a5e1cf2f959f24baf491a9bf7d85c8d",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/frontal.json"
+  },
+  {
+   "name": "frontal.onnx",
+   "size": 87215075,
+   "sha256": "e6c3d4448a97944a7c19f79ab7faacf7780cf9995236ad17313f46595e10f732",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/frontal.onnx"
+  },
+  {
+   "name": "horizontal.json",
+   "size": 243,
+   "sha256": "5bd23a5257786feebe2dd7439af5b0780776fab48d879916af60db6fd7e89964",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/horizontal.json"
+  },
+  {
+   "name": "horizontal.onnx",
+   "size": 87213095,
+   "sha256": "21ed6123a27f54a3a4ab6ee380f90ca1d8c66e6f332f57725f26e20715a6ff96",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/horizontal.onnx"
+  },
+  {
+   "name": "sagittal.json",
+   "size": 325,
+   "sha256": "9521eb4505c79b1ba2db1b2e9b5d57875297272838eee16a121c2ce8701c5edd",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/sagittal.json"
+  },
+  {
+   "name": "sagittal.onnx",
+   "size": 87214291,
+   "sha256": "1fb73ebf2ab7bd02abcdc734e3c294519c762703f421cffa73904d152efd7ce3",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/sagittal.onnx"
+  },
+  {
+   "name": "sutures.json",
+   "size": 309,
+   "sha256": "64be2b73a895a80a99a502bd5062be316c27f77543c787796be02b495443f59b",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/sutures.json"
+  },
+  {
+   "name": "sutures.onnx",
+   "size": 87213499,
+   "sha256": "9d23e5244f0866619bc904e3a9f4e66e218aee02527bded1ba4cb71dd766244a",
+   "url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/models-2026.12.6/sutures.onnx"
+  }
+ ]
+}
