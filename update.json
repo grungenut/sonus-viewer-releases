@@ -1,12 +1,20 @@
 {
-  "version": "2026.12.3a",
-  "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.3a/Sonus_Viewer_2026.12.3a_beta_Setup.exe",
-  "checksum": "sha256:590d87767a8ab1c80f3de709fa337df17d80ab0d2008d3de14d89502ee3f89c9",
-  "release_notes": "Beta release: Sonus Viewer is not for diagnostic use; results are for reference only.\nMarks are safer across rooms: if two computers changed the same film, you now choose which to keep.\nWorks better on slow networks: the viewer waits longer for UC PACS before saving on this computer.\nSetup now shows the beta terms and installs the software license list.",
-  "size": 836015899,
+  "version": "2026.12.8",
+  "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.8/Sonus_Viewer_2026.12.8_beta_Setup.exe",
+  "checksum": "sha256:254177741d5452ddcef29268ce57a0232c8a9bc132e3633eabc3ec6d67ed1e10",
+  "release_notes": "Arrow keys slide a selected HC or FC template (hold Shift to move it farther).",
+  "size": 836027392,
   "required": false,
   "stable": true,
   "history": [
+    {
+      "version": "2026.12.3a",
+      "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.3a/Sonus_Viewer_2026.12.3a_beta_Setup.exe",
+      "checksum": "sha256:590d87767a8ab1c80f3de709fa337df17d80ab0d2008d3de14d89502ee3f89c9",
+      "release_notes": "Beta release: Sonus Viewer is not for diagnostic use; results are for reference only.\nMarks are safer across rooms: if two computers changed the same film, you now choose which to keep.\nWorks better on slow networks: the viewer waits longer for UC PACS before saving on this computer.\nSetup now shows the beta terms and installs the software license list.",
+      "size": 836015899,
+      "stable": true
+    },
     {
       "version": "2026.12.2b",
       "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.2b/Sonus_Viewer_2026.12.2b_alpha_Setup.exe",
