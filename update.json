@@ -1,12 +1,20 @@
 {
-  "version": "2026.12.8",
-  "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.8/Sonus_Viewer_2026.12.8_beta_Setup.exe",
-  "checksum": "sha256:254177741d5452ddcef29268ce57a0232c8a9bc132e3633eabc3ec6d67ed1e10",
-  "release_notes": "Arrow keys slide a selected HC or FC template (hold Shift to move it farther).",
-  "size": 836027392,
+  "version": "2026.12.10",
+  "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.10/Sonus_Viewer_2026.12.10_beta_Setup.exe",
+  "checksum": "sha256:988aa7748579802e488a0dbd337a78d94dd9e9333ab12406dacf3069e3227cbb",
+  "release_notes": "Sonus no longer places marks by itself: every mark is placed by hand.\nThe HC template still fits itself to the skull, and the FC trace still follows the skull edge.\nThe mark-suggestion download is gone, so the setup is much smaller.",
+  "size": 118676830,
   "required": false,
   "stable": true,
   "history": [
+    {
+      "version": "2026.12.8",
+      "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.8/Sonus_Viewer_2026.12.8_beta_Setup.exe",
+      "checksum": "sha256:254177741d5452ddcef29268ce57a0232c8a9bc132e3633eabc3ec6d67ed1e10",
+      "release_notes": "Arrow keys slide a selected HC or FC template (hold Shift to move it farther).",
+      "size": 836027392,
+      "stable": true
+    },
     {
       "version": "2026.12.3a",
       "download_url": "https://github.com/grungenut/sonus-viewer-releases/releases/download/v2026.12.3a/Sonus_Viewer_2026.12.3a_beta_Setup.exe",
